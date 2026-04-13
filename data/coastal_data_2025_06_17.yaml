@@ -1,0 +1,14 @@
+names:
+  0: MYLTEN
+  1: CYGATR_WIN
+  2: HIMLEU_WIN
+  3: EGRSPP_WIN
+  4: PLAREG_WIN
+  5: LARDOM_WIN
+  6: PHASPP_SUB
+  7: PHASPP_SUR
+  8: SPYZYG
+  9: CARBRA
+nc: 10
+train: /path/to/your/datasets/20250617/train/images
+val: /path/to/your/datasets/20250617/val/images

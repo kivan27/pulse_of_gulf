@@ -1,0 +1,31 @@
+# Model weights
+*.pt
+*.pth
+*.weights
+
+# Training outputs
+runs/
+
+# Datasets (too large)
+datasets/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+*_env/
+venv/
+env/
+
+# OS
+.DS_Store
+.uuid
+
+# SAHI/prediction outputs
+visualisation/

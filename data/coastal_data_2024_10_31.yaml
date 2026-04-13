@@ -1,0 +1,15 @@
+names:
+  0: MYLTEN
+  1: CYGATR_WIN
+  2: HIMLEU_WIN
+  3: EGRSPP_WIN
+  4: PLAREG_WIN
+  5: LARDOM_WIN
+  6: PHASPP_SUB
+  7: PHASPP_SUR
+
+nc: 8
+
+test: /path/to/your/datasets/Frames_Annotations_ultra/test/images
+train: /path/to/your/datasets/Frames_Annotations_ultra/train/images
+val: /path/to/your/datasets/Frames_Annotations_ultra/val/images
