@@ -6,18 +6,18 @@ Detection is performed with [Ultralytics YOLOv10](https://github.com/THU-MIG/yol
 
 ## Species
 
-| ID | Code | Description |
-|----|------|-------------|
-| 0 | `MYLTEN` | Myllyttens |
-| 1 | `CYGATR_WIN` | Cygnus atricapilla (winter) |
-| 2 | `HIMLEU_WIN` | Himantopus leucocephalus (winter) |
-| 3 | `EGRSPP_WIN` | Egretta spp. (winter) |
-| 4 | `PLAREG_WIN` | Platalea regia (winter) |
-| 5 | `LARDOM_WIN` | Larus dominicanus (winter) |
-| 6 | `PHASPP_SUB` | Phalacrocorax spp. (submerged) |
-| 7 | `PHASPP_SUR` | Phalacrocorax spp. (surface) |
-| 8 | `SPYZYG` | Spilopelia zeylonica |
-| 9 | `CARBRA` | Carduelis brasiliensis |
+| ID | Code |
+|----|------|
+| 0 | `MYLTEN` |
+| 1 | `CYGATR_WIN` |
+| 2 | `HIMLEU_WIN` |
+| 3 | `EGRSPP_WIN` |
+| 4 | `PLAREG_WIN` |
+| 5 | `LARDOM_WIN` |
+| 6 | `PHASPP_SUB` |
+| 7 | `PHASPP_SUR` |
+| 8 | `SPYZYG` |
+| 9 | `CARBRA` |
 
 ## Repository Structure
 
